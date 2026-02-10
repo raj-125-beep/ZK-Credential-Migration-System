@@ -1,5 +1,5 @@
 🔐 ZK Credential Vault
-
+// Basic Description
 A privacy-first credential manager that uses Ethereum wallets + Zero-Knowledge proofs to let users securely recover and access their credentials across devices without ever revealing passwords or private keys.
 
 🚩 Problem
